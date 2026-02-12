@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font: inherit;
+}
+
+:root {
+    --bg-primary: #f4f5fb;
+    --bg-secondary: #ffff;
+
+    --brand-color: #ca3884;
+    --brand-color-hover: #a52c6b;
+    --danger-color: #c93847;
+
+    --color-primary: #080b12;
+    --color-secondary: #374151;
+    --color-tertiary: #9ca3af;
+
+    --border-primary: #d1d5db;
+    --border-secondary: #b9c2d0;
+
+    --ff-inter: "Inter", system-ui, sans-serif;
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semiBold: 600;
+    --fw-bold: 700;
+
+    --fs-base: 1rem;
+    --fs-sm: .875rem;
+    --fs-lg: 1.5rem;
+}
+
+html {
+    font: var(--fw-regular) var(--fs-base)/1.5 var(--ff-inter);
+    color: var(--color-secondary);
+}
+
+body {
+    background-color: var(--bg-primary);
+}
