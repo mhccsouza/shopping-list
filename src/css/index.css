@@ -45,7 +45,7 @@
                 outline: 2px solid var(--border-primary);
                 background-color: var(--bg-secondary);
                 font: var(--fw-regular) var(--fs-base)/1.4 var(--ff-inter);
-                transition: border 135ms ease-out;
+                transition: border-color 200ms ease;
                 
 
                 &::placeholder {
@@ -70,7 +70,79 @@
                 background-color: var(--brand-color);
                 color: var(--bg-secondary);
                 font: var(--fw-semiBold) var(--fs-base) var(--ff-inter);
+                cursor: pointer;
+                transition: background-color 350ms ease;
+
+                &:hover {
+                    background-color: var(--brand-color-hover);
+                }
             }
+        }
+    }
+    & ul {
+        margin-top: 2.5rem ;
+        width: 100%;
+        display: grid;
+        gap: .75rem;
+
+        & li {
+            --height: 3.5625rem;
+            width: 100%;
+            height: var(--height);
+            background-color: var(--bg-secondary);
+            padding: .5rem .75rem;
+            border-radius: .75rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            & div {
+                display: flex;
+                align-items: center;
+                gap: .75rem;
+
+                & input[type="checkbox"] {
+                    appearance: unset;
+                    width: 1rem;
+                    height: 1rem;
+                    border-radius: .375rem;
+                    border: 1px solid var(--border-primary);
+                    position: relative;
+                    
+                    &:hover, &:focus, &:focus-visible {
+                        border-color: var(--border-secondary);
+                    }
+
+                    &:checked {
+                        background-color: var(--brand-color);
+                        border: none;
+
+                        &::after {
+                            content: url('data:image/svg+xml;utf8,<svg width="9" height="7" viewBox="0 0 9 7" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.75 4.5L2.5 6.25L7.75 0.75" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+                            position: absolute;
+                            left: 50%;
+                            top: 50%;
+                            transform: translate(-50%, -50%);
+                            line-height: 0;
+                        }
+                    }
+                }
+                &:has(input:checked) {
+                    & label {
+                        text-decoration: line-through;
+                        color: var(--color-tertiary);
+                    }
+                }
+
+                & label {
+                    font: var(--fw-medium) var(--fs-base)/1.25 var(--ff-inter);
+                }
+            }
+
+            & .delet {
+                cursor: pointer;
+            }
+
         }
     }
 }
@@ -85,6 +157,7 @@
         }
 
         & fieldset {
+            margin-top: 3.875rem;
             & form {
                 flex-direction: row;
                 & input {
@@ -95,6 +168,13 @@
                 }
             }
         }
+
+        & ul {
+            & li {
+                --height: 3.0625rem;
+            }
+        }
+        
     }
 
 }
