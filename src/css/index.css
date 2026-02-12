@@ -168,6 +168,14 @@
                 color: var(--bg-secondary);
             }
         }
+
+        &.hidden {
+            display: none;
+        }
+
+        .close-message {
+            cursor: pointer;
+        }
     }
 }
 

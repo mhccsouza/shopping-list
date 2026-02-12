@@ -20,7 +20,7 @@
             <h1>Compras da semana</h1>
 
             <form>
-                <input type="text" name="nameItem" id="nameItem" placeholder="Adicione um novo item">
+                <input type="text" name="nameItem" id="nameItem" placeholder="Adicione um novo item" required>
                 <button type="submit">Adicionar item</button>
             </form>
         </fieldset>
@@ -28,7 +28,7 @@
         <ul>
             <li>
                 <div>
-                    <input type="checkbox" name="" id="id-1770916603191">
+                    <input type="checkbox" id="id-1770916603191">
                     <label for="id-1770916603191">Pão de forma</label>
                 </div>
                 <img src="src/images/delet-icon.svg" alt="" class="delet">
@@ -36,7 +36,7 @@
 
             <li>
                 <div>
-                    <input type="checkbox" name="" id="id-1770916650061">
+                    <input type="checkbox" id="id-1770916650061">
                     <label for="id-1770916650061">Café preto</label>
                 </div>
                 <img src="src/images/delet-icon.svg" alt="" class="delet">
@@ -44,7 +44,7 @@
 
             <li>
                 <div>
-                    <input type="checkbox" name="" id="id-1770916694453">
+                    <input type="checkbox" id="id-1770916694453">
                     <label for="id-1770916694453">Suco de laranja</label>
                 </div>
                 <img src="src/images/delet-icon.svg" alt="" class="delet">
@@ -52,21 +52,21 @@
 
             <li>
                 <div>
-                    <input type="checkbox" name="" id="id-1770916794465">
+                    <input type="checkbox" id="id-1770916794465">
                     <label for="id-1770916794465">Bolacha</label>
                 </div>
                 <img src="src/images/delet-icon.svg" alt="" class="delet">
             </li>
         </ul>
 
-        <div class="alertMessage">
+        <div class="alertMessage hidden">
             <div>
                 <img src="src/images/alert-icon.svg">
                 <span>
                     O item foi removido da lista
                 </span>
             </div>
-            <img src="src/images/close-icon.svg">
+            <img src="src/images/close-icon.svg" class="close-message">
         </div>
     </main>
     <script src="src/js/script.js"></script>
