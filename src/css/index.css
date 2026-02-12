@@ -1,1 +1,42 @@
 @import url(global.css);
+
+.container {
+    --max-width: 326px;
+    --padding-block-start: 2.125rem; 
+    max-width: var(--max-width);
+    width: 100%;
+    margin-inline: auto;
+    padding-block-start: var(--padding-block-start);
+
+    & .logo {
+        display: none;
+    }
+
+    & fieldset {
+        border: none;
+
+        & a {
+            display: flex;
+            align-items: center;
+            gap: .25rem;
+            color: var(--brand-color);
+            font: var(--fw-medium) var(--fs-sm)/100% var(--ff-inter);
+        }
+        & h1 {
+            font: var(--fw-bold) var(--fs-lg)/1.3333 var(--ff-inter);
+            margin-top: 1rem;
+        }
+    }
+}
+
+@media(width >= 627px) {
+    .container {
+        --max-width: 627px;
+        --padding-block-start: 1.5625rem;
+        & .logo {
+            display: flex;
+            justify-content: center;
+        }
+    }
+
+}
